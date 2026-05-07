@@ -1,0 +1,4 @@
+uid,name,role,status,last_entry,last_exit,allowed_locations,image
+53C8F795,Amen Brahem,Professor,outside,2026-05-06 10:06:40,2026-05-06 10:08:42,entrance;bibliotheque;bureau_admin;salle1;magazin,prof.jpg
+194F59A7,Ayoub Karoui,Student,inside,2026-05-06 10:06:49,2026-05-06 09:16:43,entrance;bibliotheque;salle1,student1.jpg
+13432039,Malek Ben Attia,Student,inside,2026-05-06 10:08:30,2026-05-06 09:16:53,entrance;bibliotheque;salle1,student2.jpg

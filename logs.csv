@@ -1,0 +1,8 @@
+timestamp,uid,name,role,location,action,result,reason,device,image2026-05-02 19:30:33,53C8F795,Amen Brahem,Professor,entrance,entry,granted,status_changed_to_inside,mobile_reader,prof.jpg
+2026-05-06 09:58:47,A366D20F,Unknown,-,entrance,scan,denied,unknown_uid,mobile_reader,unauthorized.jpg
+2026-05-06 10:06:40,53C8F795,Amen Brahem,Professor,entrance,entry,granted,status_changed_to_inside,mobile_reader,prof.jpg
+2026-05-06 10:06:49,194F59A7,Ayoub Karoui,Student,entrance,entry,granted,status_changed_to_inside,mobile_reader,student1.jpg
+2026-05-06 10:07:06,194F59A7,Ayoub Karoui,Student,magazin,access_attempt,denied,unauthorized,mobile_reader,student1.jpg
+2026-05-06 10:07:18,53C8F795,Amen Brahem,Professor,magazin,access,granted,authorized,mobile_reader,prof.jpg
+2026-05-06 10:08:30,13432039,Malek Ben Attia,Student,entrance,entry,granted,status_changed_to_inside,mobile_reader,student2.jpg
+2026-05-06 10:08:42,53C8F795,Amen Brahem,Professor,entrance,exit,granted,status_changed_to_outside,mobile_reader,prof.jpg
